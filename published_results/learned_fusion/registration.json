@@ -1,0 +1,12 @@
+{
+  "source_dx_HR": -1.5,
+  "source_dy_HR": -1.5,
+  "interpolation": "bicubic",
+  "padding": "border replication",
+  "output": "clamp to [0,1], round to uint8, normalize by255",
+  "frozen_setting": true,
+  "chosen_on": "train_sample019 validation frames10,30,50,70,90 only; diagnostic crop16; PSNR grid search offsets[-2,2] step0.5",
+  "test_GT_used": false,
+  "applies_to": "TecoGAN current and neighboring frames before flow alignment and every learned/fixed blend",
+  "interpretation": "Empirical fixed grid registration. The gain from registration must not be attributed to the learned gate."
+}

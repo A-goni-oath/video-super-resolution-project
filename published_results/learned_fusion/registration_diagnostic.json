@@ -1,0 +1,69 @@
+{
+  "validation_only": true,
+  "not_a_test_score": true,
+  "sampling_convention": "positive displacement samples source to right/down; no per-frame fitting",
+  "results": {
+    "B": {
+      "native": {
+        "branch": "B",
+        "sample_source_dx_HR": 0.0,
+        "sample_source_dy_HR": 0.0,
+        "validation_frames": [
+          10,
+          30,
+          50,
+          70,
+          90
+        ],
+        "crop_border_for_diagnostic": 16,
+        "PSNR": 32.53599548339844
+      },
+      "best": {
+        "branch": "B",
+        "sample_source_dx_HR": 0.0,
+        "sample_source_dy_HR": 0.0,
+        "validation_frames": [
+          10,
+          30,
+          50,
+          70,
+          90
+        ],
+        "crop_border_for_diagnostic": 16,
+        "PSNR": 32.53599548339844
+      },
+      "gain_dB": 0.0
+    },
+    "G": {
+      "native": {
+        "branch": "G",
+        "sample_source_dx_HR": 0.0,
+        "sample_source_dy_HR": 0.0,
+        "validation_frames": [
+          10,
+          30,
+          50,
+          70,
+          90
+        ],
+        "crop_border_for_diagnostic": 16,
+        "PSNR": 21.07329559326172
+      },
+      "best": {
+        "branch": "G",
+        "sample_source_dx_HR": -1.5,
+        "sample_source_dy_HR": -1.5,
+        "validation_frames": [
+          10,
+          30,
+          50,
+          70,
+          90
+        ],
+        "crop_border_for_diagnostic": 16,
+        "PSNR": 26.49834632873535
+      },
+      "gain_dB": 5.425050735473633
+    }
+  }
+}

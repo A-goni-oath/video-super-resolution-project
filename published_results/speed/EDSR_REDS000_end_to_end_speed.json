@@ -1,0 +1,46 @@
+{
+  "method": "EDSR_Mx4_f64b16",
+  "sequence": "REDS_000",
+  "timestamp": "2026-11-20T14:02:09+08:00",
+  "timing_definition": "read LR frame + EDSR inference/postprocess + save HR PNG",
+  "excluded_from_end_to_end": [
+    "model construction",
+    "checkpoint loading",
+    "warm-up"
+  ],
+  "frame_count": 100,
+  "input_resolution": "320x180",
+  "output_resolution": "1280x720",
+  "scale": 4,
+  "png_compression": 3,
+  "model_load_seconds_excluded": 0.1588995000001887,
+  "warmup_iterations": 5,
+  "warmup_seconds_excluded": 3.6079946999998356,
+  "end_to_end_seconds": 13.991823099999237,
+  "average_seconds_per_frame": 0.13991823099999237,
+  "average_milliseconds_per_frame": 139.91823099999237,
+  "fps": 7.147031468687269,
+  "per_frame_seconds_mean": 0.13991007699993133,
+  "per_frame_seconds_std": 0.007116834336140004,
+  "component_seconds": {
+    "read": 0.9814229999938107,
+    "inference_and_postprocess": 3.2041048999872146,
+    "png_write": 9.801044899995759
+  },
+  "input_directory": "${VSR_DATA_ROOT}/val_sharp_bicubic/000",
+  "output_directory": "results/speed_benchmark/edsr/REDS_000",
+  "checkpoint": "third_party/BasicSR/experiments/pretrained_models/EDSR/EDSR_Mx4_f64b16_DIV2K_official-0c287733.pth",
+  "hardware": {
+    "device": "cuda:0",
+    "gpu_name": "NVIDIA GeForce RTX 5070 Ti",
+    "driver_version": "621.01",
+    "gpu_memory_mib": 16303
+  },
+  "software": {
+    "python": "3.10.22",
+    "pytorch": "2.11.0+cu128",
+    "cuda_runtime": "12.8",
+    "opencv": "5.0.0",
+    "cudnn_benchmark": true
+  }
+}

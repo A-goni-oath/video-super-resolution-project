@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-25",
+  "scope": "19 main methods on both complete HPC samples",
+  "complete": true,
+  "checks": [
+    {
+      "dataset": "REDS-sample",
+      "completed_main_methods": 19,
+      "clips_per_method": 30,
+      "GT_frames_per_method": 3000,
+      "GT_temporal_pairs_per_method": 2970,
+      "fid_methods": 19,
+      "table_sha256": "8b5028226ae05b027667df2720f2bc64d61fb3a469388862e5fc42cad5960043",
+      "deferred_ablation_score_records": 0
+    },
+    {
+      "dataset": "Vimeo-LR",
+      "completed_main_methods": 19,
+      "clips_per_method": 7824,
+      "GT_frames_per_method": 7824,
+      "GT_temporal_pairs_per_method": 0,
+      "fid_methods": 19,
+      "table_sha256": "d46eee6a08a7590dc8c9c3b3cde3ebc4e953c39f78be21a51910365cae5eca82",
+      "deferred_ablation_score_records": 0
+    }
+  ],
+  "deferred_ablations": 30,
+  "models_or_metrics_retrained_or_reselected": false,
+  "note": "Vimeo has center GT only; no fabricated GT temporal metrics. This does not claim 49-experiment completion."
+}

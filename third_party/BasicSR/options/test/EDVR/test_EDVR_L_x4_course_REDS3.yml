@@ -1,0 +1,51 @@
+name: course_EDVR_REDS3_x4
+model_type: EDVRModel
+scale: 4
+num_gpu: 1
+manual_seed: 0
+
+datasets:
+  test:
+    # BasicSR's VideoTestDataset accepts the canonical REDS4 name. The
+    # three-sequence meta file below still limits this run to 011/015/020.
+    name: REDS4
+    type: VideoTestDataset
+    dataroot_gt: ${VSR_DATA_ROOT}/val_sharp
+    dataroot_lq: ${VSR_DATA_ROOT}/val_sharp_bicubic
+    meta_info_file: basicsr/data/meta_info/meta_info_REDS3_course_GT.txt
+    io_backend:
+      type: disk
+    cache_data: false
+    num_frame: 5
+    padding: reflection_circle
+
+network_g:
+  type: EDVR
+  num_in_ch: 3
+  num_out_ch: 3
+  num_feat: 128
+  num_frame: 5
+  deformable_groups: 8
+  num_extract_block: 5
+  num_reconstruct_block: 40
+  center_frame_idx: ~
+  hr_in: false
+  with_predeblur: false
+  with_tsa: true
+
+path:
+  pretrain_network_g: experiments/pretrained_models/EDVR/EDVR_L_x4_SR_REDS_official-9f5f5039.pth
+  strict_load_g: true
+
+val:
+  save_img: true
+  suffix: ~
+  metrics:
+    psnr:
+      type: calculate_psnr
+      crop_border: 0
+      test_y_channel: false
+    ssim:
+      type: calculate_ssim
+      crop_border: 0
+      test_y_channel: false

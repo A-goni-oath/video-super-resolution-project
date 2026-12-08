@@ -1,0 +1,50 @@
+{
+  "BasicVSRPP": {
+    "psnr": 0.0,
+    "ssim": 0.0,
+    "lpips": 0.0,
+    "tlpips": 1.0536174580369484e-09,
+    "temporal_residual_L1": 0.0,
+    "warp_mae": 0.0
+  },
+  "TecoGAN": {
+    "psnr": 0.0,
+    "ssim": 0.0,
+    "lpips": 0.0,
+    "tlpips": 1.3546510180956206e-09,
+    "temporal_residual_L1": 0.0,
+    "warp_mae": 0.0
+  },
+  "Fixed035": {
+    "psnr": 0.0,
+    "ssim": 0.0,
+    "lpips": 0.0,
+    "tlpips": 1.5051677959565524e-10,
+    "temporal_residual_L1": 0.0,
+    "warp_mae": 0.0
+  },
+  "Rule035": {
+    "psnr": 0.0,
+    "ssim": 0.0,
+    "lpips": 0.0,
+    "tlpips": 1.5051677959565524e-10,
+    "temporal_residual_L1": 0.0,
+    "warp_mae": 0.0
+  },
+  "ConstantValAlpha": {
+    "psnr": 0.0,
+    "ssim": 0.0,
+    "lpips": 1.2665987009219393e-09,
+    "tlpips": 4.515503387869657e-10,
+    "temporal_residual_L1": 0.0,
+    "warp_mae": 0.0
+  },
+  "Smoke": {
+    "psnr": 0.0,
+    "ssim": 0.0,
+    "lpips": 7.450580569168253e-10,
+    "tlpips": 4.515503387869657e-10,
+    "temporal_residual_L1": 0.0,
+    "warp_mae": 0.0
+  }
+}

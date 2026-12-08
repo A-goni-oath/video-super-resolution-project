@@ -1,0 +1,8 @@
+﻿metric,direction,meaning,protocol,GT_required
+PSNR,higher,Pixel reconstruction fidelity computed from RGB MSE,"RGB uint8, crop_border0; per-frame dB then mean",yes
+SSIM,higher,"Local luminance, contrast and structural agreement","BasicSR-equivalent RGB, 11x11 Gaussian sigma1.5 valid windows; crop_border0",yes
+LPIPS,lower,Paired spatial perceptual-feature distance to GT,"Frozen AlexNet, LPIPS v0.1, RGB normalized to[-1,1]",yes
+FID,lower,Difference between complete generated and GT image-feature distributions,"torch-fidelity Inception-v3-compat2048; computed per dataset, not per-frame averages",GT/reference distribution
+tLPIPS,lower,Absolute difference between GT and SR consecutive-frame LPIPS changes,"abs(LPIPS(GTprev,GTcur)-LPIPS(SRprev,SRcur)); raw scale without x100; within clips only",consecutive GT
+temporal_residual_L1,lower,Difference between GT and SR input-flow-compensated RGB residuals,"Frozen LR SPyNet flow, HR displacement x4, common validity masks, normalized RGB[0,1]",consecutive GT
+Warp MAE,lower with caution,SR change after input-flow compensation; blur can also lower this value,"Same input SPyNet flow and valid masks, normalized RGB[0,1]",no

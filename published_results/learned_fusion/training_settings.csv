@@ -1,0 +1,8 @@
+﻿method,mode,width,parameters,train_steps,init,lambda_MSE,lambda_LPIPS,lambda_temporal,oracle_aux_warmup_steps,seconds,checkpoint_step,seed
+Rec_Single,single,24,209761,8000,random,1,0.0,0.0,0,350.8100173473358,1000,2404
+Rec_Aligned,aligned,24,212785,8000,random,1,0.0,0.0,0,318.7628779411316,6500,2404
+Rec_DoG,aligned_dog,24,214081,8000,random,1,0.0,0.0,0,310.4073340892792,3500,2404
+Rec_OracleWarm32,aligned_dog,32,377601,8000,random,1,0.0,0.0,1000,325.9662630558014,6500,2404
+Rec_Best,aligned_dog,32,377601,8000,random,1,0.0,0.0,1000,325.9662630558014,6500,2404
+Per_Best,aligned_dog,32,377601,3000,J:\3201_project\project1_vsr\learned_fusion_20261204\calibrated_v1\checkpoints\Rec_OracleWarm32\best.pth,1,0.008,0.0,0,140.83535933494568,3000,2404
+Temporal_Best,aligned_dog,32,377601,3000,J:\3201_project\project1_vsr\learned_fusion_20261204\calibrated_v1\checkpoints\Per_0p008\best.pth,1,0.008,0.08,0,306.90291357040405,1000,2404

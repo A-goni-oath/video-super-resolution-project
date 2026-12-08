@@ -1,0 +1,16 @@
+{
+  "steps": 3000,
+  "best_score": 0.07125485626999865,
+  "selection": "validation patch LPIPS",
+  "seconds": 144.41642236709595,
+  "last_validation": {
+    "mse": 0.0005586293055531904,
+    "PSNR_from_patch_MSE": 32.528762850578566,
+    "baseline_PSNR_from_patch_MSE": 32.524929449364976,
+    "lpips": 0.07125530123096152,
+    "temporal_residual_L1": null,
+    "alpha_mean": 0.004066153705484935,
+    "alpha_exact_zero_fraction": 0.48045333390383377,
+    "alpha_above_035_fraction": 0.0
+  }
+}

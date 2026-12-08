@@ -1,0 +1,16 @@
+[
+  {
+    "clip": "REDS/000",
+    "frames": 7,
+    "maximum_uint8_difference": 1,
+    "mean_uint8_difference": 1.9634589947089947e-05,
+    "fraction_gt1": 0.0
+  },
+  {
+    "clip": "Vimeo/00001_0266",
+    "frames": 7,
+    "maximum_uint8_difference": 1,
+    "mean_uint8_difference": 1.7023410926870747e-05,
+    "fraction_gt1": 0.0
+  }
+]

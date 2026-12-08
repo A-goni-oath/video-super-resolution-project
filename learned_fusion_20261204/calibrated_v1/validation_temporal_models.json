@@ -1,0 +1,17 @@
+{
+  "Rec_Best": {
+    "path": "learned_fusion_20261204/calibrated_v1/checkpoints/Rec_OracleWarm32/best.pth"
+  },
+  "Per_Best": {
+    "path": "learned_fusion_20261204/calibrated_v1/checkpoints/Per_0p008/best.pth"
+  },
+  "Temporal_0p005": {
+    "path": "learned_fusion_20261204/calibrated_v1/checkpoints/Temporal_0p005/best.pth"
+  },
+  "Temporal_0p02": {
+    "path": "learned_fusion_20261204/calibrated_v1/checkpoints/Temporal_0p02/best.pth"
+  },
+  "Temporal_0p08": {
+    "path": "learned_fusion_20261204/calibrated_v1/checkpoints/Temporal_0p08/best.pth"
+  }
+}

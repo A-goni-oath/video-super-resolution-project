@@ -1,0 +1,129 @@
+{
+  "passed": true,
+  "comparisons": [
+    {
+      "frame": 0,
+      "x": 0,
+      "y": 0,
+      "max_feature_abs_difference": 0.0,
+      "flow_exact": true,
+      "mask_exact": true
+    },
+    {
+      "frame": 0,
+      "x": 576,
+      "y": 296,
+      "max_feature_abs_difference": 0.0,
+      "flow_exact": true,
+      "mask_exact": true
+    },
+    {
+      "frame": 0,
+      "x": 1152,
+      "y": 592,
+      "max_feature_abs_difference": 0.0,
+      "flow_exact": true,
+      "mask_exact": true
+    },
+    {
+      "frame": 1,
+      "x": 0,
+      "y": 0,
+      "max_feature_abs_difference": 0.0,
+      "flow_exact": true,
+      "mask_exact": true
+    },
+    {
+      "frame": 1,
+      "x": 576,
+      "y": 296,
+      "max_feature_abs_difference": 0.0,
+      "flow_exact": true,
+      "mask_exact": true
+    },
+    {
+      "frame": 1,
+      "x": 1152,
+      "y": 592,
+      "max_feature_abs_difference": 0.0,
+      "flow_exact": true,
+      "mask_exact": true
+    },
+    {
+      "frame": 50,
+      "x": 0,
+      "y": 0,
+      "max_feature_abs_difference": 0.0,
+      "flow_exact": true,
+      "mask_exact": true
+    },
+    {
+      "frame": 50,
+      "x": 576,
+      "y": 296,
+      "max_feature_abs_difference": 0.0,
+      "flow_exact": true,
+      "mask_exact": true
+    },
+    {
+      "frame": 50,
+      "x": 1152,
+      "y": 592,
+      "max_feature_abs_difference": 0.0,
+      "flow_exact": true,
+      "mask_exact": true
+    },
+    {
+      "frame": 98,
+      "x": 0,
+      "y": 0,
+      "max_feature_abs_difference": 0.0,
+      "flow_exact": true,
+      "mask_exact": true
+    },
+    {
+      "frame": 98,
+      "x": 576,
+      "y": 296,
+      "max_feature_abs_difference": 0.0,
+      "flow_exact": true,
+      "mask_exact": true
+    },
+    {
+      "frame": 98,
+      "x": 1152,
+      "y": 592,
+      "max_feature_abs_difference": 0.0,
+      "flow_exact": true,
+      "mask_exact": true
+    },
+    {
+      "frame": 99,
+      "x": 0,
+      "y": 0,
+      "max_feature_abs_difference": 0.0,
+      "flow_exact": true,
+      "mask_exact": true
+    },
+    {
+      "frame": 99,
+      "x": 576,
+      "y": 296,
+      "max_feature_abs_difference": 0.0,
+      "flow_exact": true,
+      "mask_exact": true
+    },
+    {
+      "frame": 99,
+      "x": 1152,
+      "y": 592,
+      "max_feature_abs_difference": 0.0,
+      "flow_exact": true,
+      "mask_exact": true
+    }
+  ],
+  "full_frame_features_seconds_for5_frames": 1.342436799999632,
+  "ROI_features_seconds_for15_patches": 0.1217979999983072,
+  "timing_limit": "Concurrent GPU workload; numerical equivalence is the acceptance condition, not these timings",
+  "global_coordinate_grid_and_fixed_registration_unchanged": true
+}

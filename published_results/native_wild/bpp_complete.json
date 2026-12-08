@@ -1,0 +1,10 @@
+{
+  "frames": 60,
+  "full_sequence_context": true,
+  "cpu_cache_length": 20,
+  "propagation_cache": "file-backed FP32, no quantization",
+  "disk_cache_source_sha256": "584785f0249be62fa53fe50b336d98613a0fb87ca37eb23f4c964db41ac0b700",
+  "six_frame_cache_equivalence": 0.0,
+  "seconds": 164.28047633171082,
+  "weights": "learned_fusion_20261204/assets/basicvsr_plusplus_reds4.pth"
+}

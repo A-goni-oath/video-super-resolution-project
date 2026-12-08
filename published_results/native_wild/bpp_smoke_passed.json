@@ -1,0 +1,18 @@
+{
+  "frames": 6,
+  "shape": [
+    1,
+    6,
+    3,
+    1088,
+    1920
+  ],
+  "cpu_cache": true,
+  "torch": "2.11.0+cu128",
+  "peak_GPU_MiB": 2094.17138671875,
+  "gradient_context": "no_grad",
+  "video_outputs_written": false,
+  "disk_cache_verified": true,
+  "max_absolute_difference": 0.0,
+  "disk_cache_source_sha256": "584785f0249be62fa53fe50b336d98613a0fb87ca37eb23f4c964db41ac0b700"
+}

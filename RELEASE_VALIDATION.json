@@ -1,0 +1,15 @@
+{
+  "python_files_compile_checked": 237,
+  "selected_registry_weights_hash_verified": 7,
+  "credential_pattern_scan": "passed",
+  "README_local_links": "passed",
+  "file_count_excluding_git": 486,
+  "total_MiB": 121.42756462097168,
+  "maximum_file_MiB": 11.626158714294434,
+  "lightweight_runtime_checks": {
+    "part1_help": "passed in torch310",
+    "final_evaluator_help": "passed in torch310"
+  },
+  "full_dataset_evaluation_rerun_during_publication": false,
+  "new_training_during_publication": false
+}

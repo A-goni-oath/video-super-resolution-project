@@ -1,0 +1,31 @@
+{
+  "frames": 60,
+  "models": {
+    "Rec_Best": {
+      "path": "learned_fusion_20261204/calibrated_v1/checkpoints/Rec_OracleWarm32/best.pth",
+      "sha256": "3de6ed898b1c339a9ed2a8902adda726ad5a709ea8e54c5d27c6b62a32451806"
+    },
+    "Per_Best": {
+      "path": "learned_fusion_20261204/calibrated_v1/checkpoints/Per_0p008/best.pth",
+      "sha256": "9780279a2d163bc0eb3f800c353b58f49b108d00471f3711618a9d62b74758b5"
+    },
+    "Temporal_Best": {
+      "path": "learned_fusion_20261204/calibrated_v1/checkpoints/Temporal_0p08/best.pth",
+      "sha256": "a7fa2514855bf05b01b82d785928df0b093ab780293b0483ce353274975c93fe"
+    }
+  },
+  "registration": {
+    "source_dx_HR": -1.5,
+    "source_dy_HR": -1.5,
+    "interpolation": "bicubic",
+    "padding": "border replication",
+    "output": "clamp to [0,1], round to uint8, normalize by255",
+    "frozen_setting": true,
+    "chosen_on": "train_sample019 validation frames10,30,50,70,90 only; diagnostic crop16; PSNR grid search offsets[-2,2] step0.5",
+    "test_GT_used": false,
+    "applies_to": "TecoGAN current and neighboring frames before flow alignment and every learned/fixed blend",
+    "interpretation": "Empirical fixed grid registration. The gain from registration must not be attributed to the learned gate."
+  },
+  "new_training": false,
+  "GT_used": false
+}

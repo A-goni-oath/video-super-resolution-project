@@ -1,0 +1,47 @@
+[
+  {
+    "method": "Rec_Best",
+    "GPU": "NVIDIA GeForce RTX 5070 Ti",
+    "precision": "FP32",
+    "HR_height": 720,
+    "HR_width": 1280,
+    "batch": 1,
+    "parameters": 377601,
+    "gate_only_mean_ms": 20.59065055847168,
+    "gate_only_median_ms": 20.50641632080078,
+    "cached_branches_feature_preparation_and_gate_mean_ms": 217.55541000020457,
+    "gate_only_scope": "Prebuilt input tensor; excludes feature preparation, branch inference, flow estimation and all IO",
+    "feature_plus_gate_scope": "File-backed branch caches and cached flow; includes feature preparation, registration and possible cache IO/page faults; excludes branch/flow inference and PNG saving",
+    "comparison_limit": "Feature-plus-gate timings depend on cache state and order; do not use as a method speed ranking or end-to-end FPS"
+  },
+  {
+    "method": "Per_Best",
+    "GPU": "NVIDIA GeForce RTX 5070 Ti",
+    "precision": "FP32",
+    "HR_height": 720,
+    "HR_width": 1280,
+    "batch": 1,
+    "parameters": 377601,
+    "gate_only_mean_ms": 20.687400563557944,
+    "gate_only_median_ms": 20.516703605651855,
+    "cached_branches_feature_preparation_and_gate_mean_ms": 117.78041000034136,
+    "gate_only_scope": "Prebuilt input tensor; excludes feature preparation, branch inference, flow estimation and all IO",
+    "feature_plus_gate_scope": "File-backed branch caches and cached flow; includes feature preparation, registration and possible cache IO/page faults; excludes branch/flow inference and PNG saving",
+    "comparison_limit": "Feature-plus-gate timings depend on cache state and order; do not use as a method speed ranking or end-to-end FPS"
+  },
+  {
+    "method": "Temporal_Best",
+    "GPU": "NVIDIA GeForce RTX 5070 Ti",
+    "precision": "FP32",
+    "HR_height": 720,
+    "HR_width": 1280,
+    "batch": 1,
+    "parameters": 377601,
+    "gate_only_mean_ms": 20.490777842203777,
+    "gate_only_median_ms": 20.408896446228027,
+    "cached_branches_feature_preparation_and_gate_mean_ms": 120.54630999991787,
+    "gate_only_scope": "Prebuilt input tensor; excludes feature preparation, branch inference, flow estimation and all IO",
+    "feature_plus_gate_scope": "File-backed branch caches and cached flow; includes feature preparation, registration and possible cache IO/page faults; excludes branch/flow inference and PNG saving",
+    "comparison_limit": "Feature-plus-gate timings depend on cache state and order; do not use as a method speed ranking or end-to-end FPS"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "GT_files": {
+    "train": 1900,
+    "validation": 100,
+    "REDS": 3000,
+    "Vimeo": 7824
+  },
+  "SHA256_overlap": {
+    "train vs validation": {
+      "identical_PNG_contents": 0,
+      "examples": []
+    },
+    "train vs REDS": {
+      "identical_PNG_contents": 0,
+      "examples": []
+    },
+    "train vs Vimeo": {
+      "identical_PNG_contents": 0,
+      "examples": []
+    },
+    "validation vs REDS": {
+      "identical_PNG_contents": 0,
+      "examples": []
+    },
+    "validation vs Vimeo": {
+      "identical_PNG_contents": 0,
+      "examples": []
+    }
+  },
+  "limits": "Only identical PNG byte contents are checked. This cannot rule out transformed near-duplicates or overlap in official frozen-model pretraining."
+}

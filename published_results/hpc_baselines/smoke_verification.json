@@ -1,0 +1,99 @@
+{
+  "main_methods": 19,
+  "all_experiments": 49,
+  "smoke_REDS_GT_frames": 5,
+  "smoke_Vimeo_center_frames": 1,
+  "49_configurations_both_datasets_passed": true,
+  "ssim_separable_checks": [
+    {
+      "shape": [
+        720,
+        1280,
+        3
+      ],
+      "reference": 0.6895673741886531,
+      "separable": 0.6895673741886506,
+      "CUDA_float64": 0.6895673741886499,
+      "absolute_error": 2.55351295663786e-15,
+      "CUDA_absolute_error": 3.219646771412954e-15,
+      "reference_seconds": 0.33267280000291066,
+      "separable_seconds": 0.20767659999910393
+    },
+    {
+      "shape": [
+        720,
+        1280,
+        3
+      ],
+      "reference": 1.0,
+      "separable": 1.0,
+      "CUDA_float64": 1.0,
+      "absolute_error": 0.0,
+      "CUDA_absolute_error": 0.0,
+      "reference_seconds": 0.4032452999999805,
+      "separable_seconds": 0.20538889999806997
+    },
+    {
+      "shape": [
+        720,
+        1280,
+        3
+      ],
+      "reference": 0.6800227902345489,
+      "separable": 0.680022790234546,
+      "CUDA_float64": 0.6800227902345451,
+      "absolute_error": 2.886579864025407e-15,
+      "CUDA_absolute_error": 3.774758283725532e-15,
+      "reference_seconds": 0.3497806000013952,
+      "separable_seconds": 0.31066289999944274
+    },
+    {
+      "shape": [
+        256,
+        448,
+        3
+      ],
+      "reference": 0.8856824507733639,
+      "separable": 0.8856824507733722,
+      "CUDA_float64": 0.8856824507733729,
+      "absolute_error": 8.215650382226158e-15,
+      "CUDA_absolute_error": 8.992806499463768e-15,
+      "reference_seconds": 0.03285820000019157,
+      "separable_seconds": 0.02783090000230004
+    },
+    {
+      "shape": [
+        256,
+        448,
+        3
+      ],
+      "reference": 1.0,
+      "separable": 1.0,
+      "CUDA_float64": 1.0,
+      "absolute_error": 0.0,
+      "CUDA_absolute_error": 0.0,
+      "reference_seconds": 0.034251199998834636,
+      "separable_seconds": 0.029917600000771927
+    },
+    {
+      "shape": [
+        256,
+        448,
+        3
+      ],
+      "reference": 0.8809575090983226,
+      "separable": 0.880957509098322,
+      "CUDA_float64": 0.8809575090983155,
+      "absolute_error": 5.551115123125783e-16,
+      "CUDA_absolute_error": 7.105427357601002e-15,
+      "reference_seconds": 0.031679699997766875,
+      "separable_seconds": 0.028971399999136338
+    }
+  ],
+  "maximum_ssim_error": 8.215650382226158e-15,
+  "maximum_CUDA_vs_CPU_smoke_metric_errors": {
+    "psnr": 7.105427357601002e-15,
+    "ssim": 1.84297022087776e-14
+  },
+  "full_evaluation_complete": false
+}

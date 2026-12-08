@@ -1,0 +1,696 @@
+{
+  "checkpoint_files": {
+    "EDSR": {
+      "path": "third_party/BasicSR/experiments/pretrained_models/EDSR/EDSR_Mx4_f64b16_DIV2K_official-0c287733.pth",
+      "sha256": "0c287733e70d1b8b8fc5885613ecbe451e5f3010bcae0307612ef5e4aa08dd5f",
+      "key": "params"
+    },
+    "EDSR-L": {
+      "path": "third_party/BasicSR/experiments/pretrained_models/EDSR/EDSR_Lx4_f256b32_DIV2K_official-76ee1c8f.pth",
+      "sha256": "76ee1c8f48813f46024bee8d2700f417f6b2db070e899954ff1552fbae343e93",
+      "key": "params"
+    },
+    "EDSR-Finetuned-10k": {
+      "path": "third_party/BasicSR/experiments/course_EDSR_Mx4_REDS_finetune_30k/models/net_g_10000.pth",
+      "sha256": "fb43dc33af10558d83b110a6a4fe836d738d9780ccd962e22bee7b8f94ae1226",
+      "key": "params_ema"
+    },
+    "EDVR": {
+      "path": "third_party/BasicSR/experiments/pretrained_models/EDVR/EDVR_L_x4_SR_REDS_official-9f5f5039.pth",
+      "sha256": "9f5f50393965194cc180e1313fd162bc85003bb4c2a58c23a434a33fdb3786a2",
+      "key": "params"
+    },
+    "BasicVSRPP": {
+      "path": "downloads/basicvsrpp/basicvsr_plusplus_c64n7_8x1_600k_reds4_20210217-db622b2f.pth",
+      "sha256": "db622b2fd4caae0a4c63ab5e54f1cfef7a62a0f3b8ad101aba2eae068d928549",
+      "key": "generator.* in state_dict"
+    },
+    "TecoGAN": {
+      "files": {
+        "third_party\\TecoGAN\\model\\TecoGAN.data-00000-of-00001": "e009bc08ec84c17bd8525252933ceafb164a743727285360259160e81a8e6961",
+        "third_party\\TecoGAN\\model\\TecoGAN.index": "c100584c2ec416c2daa4175ce43c5d0ebb87f13db5c340441b8e75cee0da70d3",
+        "third_party\\TecoGAN\\model\\TecoGAN.meta": "b5e126d40aced8c952b84c63a3cbe9258848a7f9a866e7e225c44ac29c979259"
+      },
+      "runtime": "Original TF1 graph, num_resblock16, warmup [5,4,3,2,1], independent state reset each clip, CPU intra4/inter1. All new clips use this runtime; floating arithmetic may differ by one uint8 level from historical default-thread runs."
+    }
+  },
+  "experiments": [
+    {
+      "method": "Bicubic",
+      "role": "main",
+      "recipe": {
+        "family": "main"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Lanczos",
+      "role": "main",
+      "recipe": {
+        "family": "main"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "TemporalAverage",
+      "role": "main",
+      "recipe": {
+        "family": "main"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "TemporalAverage_Unsharp",
+      "role": "main",
+      "recipe": {
+        "family": "main"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "EDSR",
+      "role": "main",
+      "recipe": {
+        "family": "main"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "EDSR-L",
+      "role": "main",
+      "recipe": {
+        "family": "main"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "EDSR-Finetuned-10k",
+      "role": "main",
+      "recipe": {
+        "family": "main"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "REDS train_sample000-018, 30k completed, validation019 selected 10k EMA"
+    },
+    {
+      "method": "EDVR",
+      "role": "main",
+      "recipe": {
+        "family": "main"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "TecoGAN",
+      "role": "main",
+      "recipe": {
+        "family": "main"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "AdaptiveHybrid",
+      "role": "main",
+      "recipe": {
+        "family": "main"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "DetailHybridV2",
+      "role": "main",
+      "recipe": {
+        "family": "main"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "V3_Combined",
+      "role": "main",
+      "recipe": {
+        "family": "main"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "V3_Protection",
+      "role": "main",
+      "recipe": {
+        "family": "main"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "TrackedProtectionV4",
+      "role": "main",
+      "recipe": {
+        "family": "main"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "LRConsistencyV5",
+      "role": "main",
+      "recipe": {
+        "family": "main"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "BasicVSRPP",
+      "role": "main",
+      "recipe": {
+        "family": "main"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "BPPFixed035",
+      "role": "main",
+      "recipe": {
+        "family": "main"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "BPPRiskHybrid",
+      "role": "main",
+      "recipe": {
+        "family": "main"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "BPPRegionHybrid",
+      "role": "main",
+      "recipe": {
+        "family": "main"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "FixedBlend_020",
+      "role": "ablation",
+      "recipe": {
+        "family": "fixed",
+        "alpha": 0.2
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "FixedBlend_035",
+      "role": "ablation",
+      "recipe": {
+        "family": "fixed",
+        "alpha": 0.35
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "V3_Texture",
+      "role": "ablation",
+      "recipe": {
+        "family": "region_texture"
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "TW_center_heavy_5",
+      "role": "ablation",
+      "recipe": {
+        "family": "temporal_weights",
+        "weights": [
+          0.05000000074505806,
+          0.10000000149011612,
+          0.699999988079071,
+          0.10000000149011612,
+          0.05000000074505806
+        ]
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "TW_triangular_3",
+      "role": "ablation",
+      "recipe": {
+        "family": "temporal_weights",
+        "weights": [
+          0.25,
+          0.5,
+          0.25
+        ]
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "TW_uniform_3",
+      "role": "ablation",
+      "recipe": {
+        "family": "temporal_weights",
+        "weights": [
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408
+        ]
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Unsharp_s0.5_a0.25",
+      "role": "ablation",
+      "recipe": {
+        "family": "unsharp",
+        "sigma": 0.5,
+        "amount": 0.25
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Unsharp_s0.5_a0.5",
+      "role": "ablation",
+      "recipe": {
+        "family": "unsharp",
+        "sigma": 0.5,
+        "amount": 0.5
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Unsharp_s0.5_a1",
+      "role": "ablation",
+      "recipe": {
+        "family": "unsharp",
+        "sigma": 0.5,
+        "amount": 1.0
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Unsharp_s1_a0.25",
+      "role": "ablation",
+      "recipe": {
+        "family": "unsharp",
+        "sigma": 1.0,
+        "amount": 0.25
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Unsharp_s1_a1",
+      "role": "ablation",
+      "recipe": {
+        "family": "unsharp",
+        "sigma": 1.0,
+        "amount": 1.0
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Unsharp_s1.5_a0.25",
+      "role": "ablation",
+      "recipe": {
+        "family": "unsharp",
+        "sigma": 1.5,
+        "amount": 0.25
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Unsharp_s1.5_a0.5",
+      "role": "ablation",
+      "recipe": {
+        "family": "unsharp",
+        "sigma": 1.5,
+        "amount": 0.5
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Unsharp_s1.5_a1",
+      "role": "ablation",
+      "recipe": {
+        "family": "unsharp",
+        "sigma": 1.5,
+        "amount": 1.0
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Risk_A0.2_D0.5",
+      "role": "ablation",
+      "recipe": {
+        "family": "risk",
+        "alpha": 0.2,
+        "difference": 0.5
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Risk_A0.2_D0.7",
+      "role": "ablation",
+      "recipe": {
+        "family": "risk",
+        "alpha": 0.2,
+        "difference": 0.7
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Risk_A0.2_D0.9",
+      "role": "ablation",
+      "recipe": {
+        "family": "risk",
+        "alpha": 0.2,
+        "difference": 0.9
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Risk_A0.35_D0.5",
+      "role": "ablation",
+      "recipe": {
+        "family": "risk",
+        "alpha": 0.35,
+        "difference": 0.5
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Risk_A0.35_D0.9",
+      "role": "ablation",
+      "recipe": {
+        "family": "risk",
+        "alpha": 0.35,
+        "difference": 0.9
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Risk_A0.5_D0.5",
+      "role": "ablation",
+      "recipe": {
+        "family": "risk",
+        "alpha": 0.5,
+        "difference": 0.5
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Risk_A0.5_D0.7",
+      "role": "ablation",
+      "recipe": {
+        "family": "risk",
+        "alpha": 0.5,
+        "difference": 0.7
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Risk_A0.5_D0.9",
+      "role": "ablation",
+      "recipe": {
+        "family": "risk",
+        "alpha": 0.5,
+        "difference": 0.9
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Simple_h030",
+      "role": "ablation",
+      "recipe": {
+        "family": "smooth",
+        "kind": "Simple",
+        "history": 0.3
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Simple_h050",
+      "role": "ablation",
+      "recipe": {
+        "family": "smooth",
+        "kind": "Simple",
+        "history": 0.5
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Simple_h070",
+      "role": "ablation",
+      "recipe": {
+        "family": "smooth",
+        "kind": "Simple",
+        "history": 0.7
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Flow_h030",
+      "role": "ablation",
+      "recipe": {
+        "family": "smooth",
+        "kind": "Flow",
+        "history": 0.3
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Flow_h050",
+      "role": "ablation",
+      "recipe": {
+        "family": "smooth",
+        "kind": "Flow",
+        "history": 0.5
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "Flow_h070",
+      "role": "ablation",
+      "recipe": {
+        "family": "smooth",
+        "kind": "Flow",
+        "history": 0.7
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "BP_025",
+      "role": "ablation",
+      "recipe": {
+        "family": "backprojection",
+        "strength": 0.25
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    },
+    {
+      "method": "BP_100",
+      "role": "ablation",
+      "recipe": {
+        "family": "backprojection",
+        "strength": 1.0
+      },
+      "datasets": [
+        "REDS-sample",
+        "Vimeo-LR"
+      ],
+      "training": "No additional training; official pretrained branches or deterministic operations"
+    }
+  ],
+  "main_methods": 19,
+  "total_experiments": 49,
+  "selection": "Frozen existing settings, no per-test-dataset checkpoint or parameter selection",
+  "legacy_subset_results": "Retained separately; not represented as full HPC sample results"
+}

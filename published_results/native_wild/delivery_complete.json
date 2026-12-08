@@ -1,0 +1,20 @@
+{
+  "frames_per_method": 60,
+  "methods": [
+    "Bicubic",
+    "BasicVSRPP",
+    "TecoGAN",
+    "Rec_Best",
+    "Per_Best",
+    "Temporal_Best"
+  ],
+  "output_size": [
+    1920,
+    1088
+  ],
+  "native_input": "videos/native_input.mp4",
+  "comparison": "videos/comparison_native.mp4",
+  "figure": "figures/native_comparison_frame30.png",
+  "GT_metrics": "not available for native input",
+  "new_scores_must_not_replace_old_synthetic_Warp_MAE": true
+}

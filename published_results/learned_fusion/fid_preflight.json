@@ -1,0 +1,11 @@
+{
+  "actual_FID": 0.20478668011737966,
+  "analytic_expected_mean_shift_FID": 0.2048,
+  "tolerance": 0.002,
+  "features": [
+    8,
+    2048
+  ],
+  "uses_synthetic_random_pixels_only": true,
+  "weights_download_or_cache_load_and_real_covariance_backend": true
+}

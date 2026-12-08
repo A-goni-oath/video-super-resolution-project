@@ -1,0 +1,10 @@
+{
+  "frozen_branch_caches_read_from_parent": true,
+  "registered_output_scores_match_diagnostic": true,
+  "mean_PSNR_validation5": [
+    32.43658556648597,
+    21.109711953186668,
+    26.48400581109351
+  ],
+  "GT_used_for_inference": false
+}

@@ -1,0 +1,10 @@
+{
+  "target_to_source_warp_sign": true,
+  "LR_to_HR_displacement_times_four": true,
+  "oracle_minimizes_shared_RGB_MSE_and_handles_zero_denominator": true,
+  "LPIPS_frozen_but_fusion_gradient_preserved": true,
+  "exact_BasicVSR_fallback_and_no_035_cap": true,
+  "GPU_quality_matches_BasicSR_RGB_crop0": true,
+  "reused_LPIPS_features_match_direct_network_to_1e_minus6": true,
+  "fixed_G_registration_matches_independent_OpenCV_translation": true
+}

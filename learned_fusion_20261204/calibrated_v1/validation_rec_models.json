@@ -1,0 +1,11 @@
+{
+  "Rec_Single": {
+    "path": "learned_fusion_20261204/calibrated_v1/checkpoints/Rec_Single/best.pth"
+  },
+  "Rec_Aligned": {
+    "path": "learned_fusion_20261204/calibrated_v1/checkpoints/Rec_Aligned/best.pth"
+  },
+  "Rec_DoG": {
+    "path": "learned_fusion_20261204/calibrated_v1/checkpoints/Rec_DoG/best.pth"
+  }
+}

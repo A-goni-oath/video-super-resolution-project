@@ -1,0 +1,912 @@
+{
+  "dataset": "validation/train_sample019, not test data",
+  "GT_dependent_oracle_not_deployable": true,
+  "frame_count": 100,
+  "BPP_PSNR": 32.17275950870936,
+  "Oracle_continuous_PSNR": 34.030446599262234,
+  "mean_alpha": 0.26868868827819825,
+  "continuous_bound_note": "Analytic MSE optimum before final 8-bit quantization; not a learned inference result",
+  "per_frame": [
+    {
+      "frame": 0,
+      "BPP_psnr": 31.020391156848387,
+      "Oracle_continuous_psnr": 32.64256550941607,
+      "oracle_alpha_mean": 0.26844078302383423,
+      "oracle_nonzero_fraction": 0.42933377623558044,
+      "BPP_mse": 0.0007906074170023203,
+      "Oracle_mse": 0.0005441810935735703
+    },
+    {
+      "frame": 1,
+      "BPP_psnr": 31.56107336980661,
+      "Oracle_continuous_psnr": 33.22561815533935,
+      "oracle_alpha_mean": 0.2687642276287079,
+      "oracle_nonzero_fraction": 0.4366384744644165,
+      "BPP_mse": 0.0006980598554946482,
+      "Oracle_mse": 0.00047581506078131497
+    },
+    {
+      "frame": 2,
+      "BPP_psnr": 31.997018445129378,
+      "Oracle_continuous_psnr": 33.768783018005514,
+      "oracle_alpha_mean": 0.27091047167778015,
+      "oracle_nonzero_fraction": 0.44809895753860474,
+      "BPP_mse": 0.0006313906633295119,
+      "Oracle_mse": 0.0004198766255285591
+    },
+    {
+      "frame": 3,
+      "BPP_psnr": 32.13937982293188,
+      "Oracle_continuous_psnr": 33.897600369801694,
+      "oracle_alpha_mean": 0.26239484548568726,
+      "oracle_nonzero_fraction": 0.4465201795101166,
+      "BPP_mse": 0.0006110292742960155,
+      "Oracle_mse": 0.0004076054319739342
+    },
+    {
+      "frame": 4,
+      "BPP_psnr": 32.20152017132073,
+      "Oracle_continuous_psnr": 34.035054624758544,
+      "oracle_alpha_mean": 0.2625524401664734,
+      "oracle_nonzero_fraction": 0.45143774151802063,
+      "BPP_mse": 0.0006023487076163292,
+      "Oracle_mse": 0.0003949067322537303
+    },
+    {
+      "frame": 5,
+      "BPP_psnr": 31.922244530197553,
+      "Oracle_continuous_psnr": 33.73007323947575,
+      "oracle_alpha_mean": 0.2564336657524109,
+      "oracle_nonzero_fraction": 0.44808050990104675,
+      "BPP_mse": 0.0006423556478694081,
+      "Oracle_mse": 0.0004236358217895031
+    },
+    {
+      "frame": 6,
+      "BPP_psnr": 32.053925729624275,
+      "Oracle_continuous_psnr": 33.827048550840765,
+      "oracle_alpha_mean": 0.25779464840888977,
+      "oracle_nonzero_fraction": 0.4426605999469757,
+      "BPP_mse": 0.000623171275947243,
+      "Oracle_mse": 0.00041428112308494747
+    },
+    {
+      "frame": 7,
+      "BPP_psnr": 32.24874810617085,
+      "Oracle_continuous_psnr": 34.06429680721269,
+      "oracle_alpha_mean": 0.26376163959503174,
+      "oracle_nonzero_fraction": 0.4510297477245331,
+      "BPP_mse": 0.0005958338733762503,
+      "Oracle_mse": 0.00039225665386766195
+    },
+    {
+      "frame": 8,
+      "BPP_psnr": 32.292965538139725,
+      "Oracle_continuous_psnr": 34.098905391840695,
+      "oracle_alpha_mean": 0.2645145654678345,
+      "oracle_nonzero_fraction": 0.45141276717185974,
+      "BPP_mse": 0.000589798204600811,
+      "Oracle_mse": 0.00038914321339689195
+    },
+    {
+      "frame": 9,
+      "BPP_psnr": 32.03860077954681,
+      "Oracle_continuous_psnr": 33.770123720734574,
+      "oracle_alpha_mean": 0.26929736137390137,
+      "oracle_nonzero_fraction": 0.449114590883255,
+      "BPP_mse": 0.0006253741448745131,
+      "Oracle_mse": 0.00041974702617153525
+    },
+    {
+      "frame": 10,
+      "BPP_psnr": 32.034943667780645,
+      "Oracle_continuous_psnr": 33.88175617363852,
+      "oracle_alpha_mean": 0.26679858565330505,
+      "oracle_nonzero_fraction": 0.4543207585811615,
+      "BPP_mse": 0.0006259009824134409,
+      "Oracle_mse": 0.00040909519884735346
+    },
+    {
+      "frame": 11,
+      "BPP_psnr": 31.566326432225182,
+      "Oracle_continuous_psnr": 33.30255553311625,
+      "oracle_alpha_mean": 0.26429814100265503,
+      "oracle_nonzero_fraction": 0.4511697292327881,
+      "BPP_mse": 0.0006972160190343857,
+      "Oracle_mse": 0.00046745999134145677
+    },
+    {
+      "frame": 12,
+      "BPP_psnr": 31.606201030996427,
+      "Oracle_continuous_psnr": 33.34652505405999,
+      "oracle_alpha_mean": 0.26206010580062866,
+      "oracle_nonzero_fraction": 0.44915148615837097,
+      "BPP_mse": 0.0006908438517712057,
+      "Oracle_mse": 0.00046275113709270954
+    },
+    {
+      "frame": 13,
+      "BPP_psnr": 31.617825710445587,
+      "Oracle_continuous_psnr": 33.3643954222618,
+      "oracle_alpha_mean": 0.2678084075450897,
+      "oracle_nonzero_fraction": 0.4525195360183716,
+      "BPP_mse": 0.000688997155521065,
+      "Oracle_mse": 0.00046085091889835894
+    },
+    {
+      "frame": 14,
+      "BPP_psnr": 31.82888511227914,
+      "Oracle_continuous_psnr": 33.640409756797325,
+      "oracle_alpha_mean": 0.26406747102737427,
+      "oracle_nonzero_fraction": 0.4567057490348816,
+      "BPP_mse": 0.0006563137285411358,
+      "Oracle_mse": 0.00043247302528470755
+    },
+    {
+      "frame": 15,
+      "BPP_psnr": 31.65331854038742,
+      "Oracle_continuous_psnr": 33.41935546722563,
+      "oracle_alpha_mean": 0.2673966586589813,
+      "oracle_nonzero_fraction": 0.4554177522659302,
+      "BPP_mse": 0.0006833892548456788,
+      "Oracle_mse": 0.0004550555895548314
+    },
+    {
+      "frame": 16,
+      "BPP_psnr": 32.23157933252419,
+      "Oracle_continuous_psnr": 34.07275968260917,
+      "oracle_alpha_mean": 0.2662166655063629,
+      "oracle_nonzero_fraction": 0.4602452516555786,
+      "BPP_mse": 0.0005981940194033086,
+      "Oracle_mse": 0.0003914930275641382
+    },
+    {
+      "frame": 17,
+      "BPP_psnr": 32.24019397915419,
+      "Oracle_continuous_psnr": 34.163983569967826,
+      "oracle_alpha_mean": 0.2662096619606018,
+      "oracle_nonzero_fraction": 0.46356338262557983,
+      "BPP_mse": 0.0005970086203888059,
+      "Oracle_mse": 0.00038335545104928315
+    },
+    {
+      "frame": 18,
+      "BPP_psnr": 31.89822915728034,
+      "Oracle_continuous_psnr": 33.79189170575104,
+      "oracle_alpha_mean": 0.2554810047149658,
+      "oracle_nonzero_fraction": 0.45668837428092957,
+      "BPP_mse": 0.0006459175492636859,
+      "Oracle_mse": 0.0004176484071649611
+    },
+    {
+      "frame": 19,
+      "BPP_psnr": 31.98125551874635,
+      "Oracle_continuous_psnr": 33.84055516733917,
+      "oracle_alpha_mean": 0.26473429799079895,
+      "oracle_nonzero_fraction": 0.45993492007255554,
+      "BPP_mse": 0.0006336864898912609,
+      "Oracle_mse": 0.0004129947046749294
+    },
+    {
+      "frame": 20,
+      "BPP_psnr": 32.0111598461643,
+      "Oracle_continuous_psnr": 33.906494928563646,
+      "oracle_alpha_mean": 0.2657034993171692,
+      "oracle_nonzero_fraction": 0.4608224928379059,
+      "BPP_mse": 0.0006293380865827203,
+      "Oracle_mse": 0.0004067714908160269
+    },
+    {
+      "frame": 21,
+      "BPP_psnr": 32.15519931660586,
+      "Oracle_continuous_psnr": 34.20787111034501,
+      "oracle_alpha_mean": 0.2613658010959625,
+      "oracle_nonzero_fraction": 0.46593424677848816,
+      "BPP_mse": 0.0006088076042942703,
+      "Oracle_mse": 0.0003795009688474238
+    },
+    {
+      "frame": 22,
+      "BPP_psnr": 31.68040851897159,
+      "Oracle_continuous_psnr": 33.60510348760391,
+      "oracle_alpha_mean": 0.2581372559070587,
+      "oracle_nonzero_fraction": 0.45780709385871887,
+      "BPP_mse": 0.0006791397463530302,
+      "Oracle_mse": 0.00043600317439995706
+    },
+    {
+      "frame": 23,
+      "BPP_psnr": 31.879524833994633,
+      "Oracle_continuous_psnr": 33.81699958021009,
+      "oracle_alpha_mean": 0.2668304145336151,
+      "oracle_nonzero_fraction": 0.4620648920536041,
+      "BPP_mse": 0.0006487054051831365,
+      "Oracle_mse": 0.00041524082189425826
+    },
+    {
+      "frame": 24,
+      "BPP_psnr": 32.19784492559697,
+      "Oracle_continuous_psnr": 34.16723705301149,
+      "oracle_alpha_mean": 0.25685033202171326,
+      "oracle_nonzero_fraction": 0.4555957019329071,
+      "BPP_mse": 0.0006028586649335921,
+      "Oracle_mse": 0.0003830683708656579
+    },
+    {
+      "frame": 25,
+      "BPP_psnr": 32.034448127901015,
+      "Oracle_continuous_psnr": 33.975808865976745,
+      "oracle_alpha_mean": 0.2664809823036194,
+      "oracle_nonzero_fraction": 0.4602745473384857,
+      "BPP_mse": 0.0006259724032133818,
+      "Oracle_mse": 0.00040033090044744313
+    },
+    {
+      "frame": 26,
+      "BPP_psnr": 31.91806517900949,
+      "Oracle_continuous_psnr": 33.81133669685018,
+      "oracle_alpha_mean": 0.2658053934574127,
+      "oracle_nonzero_fraction": 0.4611458480358124,
+      "BPP_mse": 0.0006429741042666137,
+      "Oracle_mse": 0.0004157826188020408
+    },
+    {
+      "frame": 27,
+      "BPP_psnr": 31.676320437509663,
+      "Oracle_continuous_psnr": 33.55759437044847,
+      "oracle_alpha_mean": 0.2636873722076416,
+      "oracle_nonzero_fraction": 0.4582107365131378,
+      "BPP_mse": 0.0006797793321311474,
+      "Oracle_mse": 0.00044079896179027855
+    },
+    {
+      "frame": 28,
+      "BPP_psnr": 31.774606621560487,
+      "Oracle_continuous_psnr": 33.70454339793319,
+      "oracle_alpha_mean": 0.2650594413280487,
+      "oracle_nonzero_fraction": 0.4592491388320923,
+      "BPP_mse": 0.00066456786589697,
+      "Oracle_mse": 0.00042613348341546953
+    },
+    {
+      "frame": 29,
+      "BPP_psnr": 31.72395268215993,
+      "Oracle_continuous_psnr": 33.58833314655569,
+      "oracle_alpha_mean": 0.273428350687027,
+      "oracle_nonzero_fraction": 0.45655274391174316,
+      "BPP_mse": 0.0006723644328303635,
+      "Oracle_mse": 0.0004376900615170598
+    },
+    {
+      "frame": 30,
+      "BPP_psnr": 32.35373034129799,
+      "Oracle_continuous_psnr": 34.41796375580854,
+      "oracle_alpha_mean": 0.26328232884407043,
+      "oracle_nonzero_fraction": 0.46254557371139526,
+      "BPP_mse": 0.0005816034390591085,
+      "Oracle_mse": 0.0003615793539211154
+    },
+    {
+      "frame": 31,
+      "BPP_psnr": 31.86418888677263,
+      "Oracle_continuous_psnr": 33.750090079224805,
+      "oracle_alpha_mean": 0.26561954617500305,
+      "oracle_nonzero_fraction": 0.45508354902267456,
+      "BPP_mse": 0.000651000184006989,
+      "Oracle_mse": 0.0004216877568978816
+    },
+    {
+      "frame": 32,
+      "BPP_psnr": 31.963435101427056,
+      "Oracle_continuous_psnr": 33.99947782572467,
+      "oracle_alpha_mean": 0.26770874857902527,
+      "oracle_nonzero_fraction": 0.4616905450820923,
+      "BPP_mse": 0.0006362920394167304,
+      "Oracle_mse": 0.0003981550398748368
+    },
+    {
+      "frame": 33,
+      "BPP_psnr": 31.622336145047647,
+      "Oracle_continuous_psnr": 33.60312364757175,
+      "oracle_alpha_mean": 0.2697627544403076,
+      "oracle_nonzero_fraction": 0.46048611402511597,
+      "BPP_mse": 0.0006882819579914212,
+      "Oracle_mse": 0.000436201982665807
+    },
+    {
+      "frame": 34,
+      "BPP_psnr": 31.68129822738253,
+      "Oracle_continuous_psnr": 33.58479385211926,
+      "oracle_alpha_mean": 0.2759599983692169,
+      "oracle_nonzero_fraction": 0.4584733247756958,
+      "BPP_mse": 0.000679000630043447,
+      "Oracle_mse": 0.0004380469035822898
+    },
+    {
+      "frame": 35,
+      "BPP_psnr": 31.727183890762404,
+      "Oracle_continuous_psnr": 33.596579588076736,
+      "oracle_alpha_mean": 0.2785976529121399,
+      "oracle_nonzero_fraction": 0.45974501967430115,
+      "BPP_mse": 0.0006718643708154559,
+      "Oracle_mse": 0.00043685975833795965
+    },
+    {
+      "frame": 36,
+      "BPP_psnr": 31.935354225287597,
+      "Oracle_continuous_psnr": 33.87820483100406,
+      "oracle_alpha_mean": 0.26807522773742676,
+      "oracle_nonzero_fraction": 0.45535808801651,
+      "BPP_mse": 0.0006404195446521044,
+      "Oracle_mse": 0.00040942986379377544
+    },
+    {
+      "frame": 37,
+      "BPP_psnr": 31.659903492781233,
+      "Oracle_continuous_psnr": 33.54939293365423,
+      "oracle_alpha_mean": 0.2728063762187958,
+      "oracle_nonzero_fraction": 0.4569889307022095,
+      "BPP_mse": 0.00068235385697335,
+      "Oracle_mse": 0.0004416321753524244
+    },
+    {
+      "frame": 38,
+      "BPP_psnr": 31.58000394847567,
+      "Oracle_continuous_psnr": 33.393670147173545,
+      "oracle_alpha_mean": 0.2767319679260254,
+      "oracle_nonzero_fraction": 0.4533897638320923,
+      "BPP_mse": 0.0006950236856937408,
+      "Oracle_mse": 0.00045775488251820207
+    },
+    {
+      "frame": 39,
+      "BPP_psnr": 31.521252045457654,
+      "Oracle_continuous_psnr": 33.32433559153086,
+      "oracle_alpha_mean": 0.2798379361629486,
+      "oracle_nonzero_fraction": 0.45467883348464966,
+      "BPP_mse": 0.0007044899393804371,
+      "Oracle_mse": 0.0004651215276680887
+    },
+    {
+      "frame": 40,
+      "BPP_psnr": 31.133668567958523,
+      "Oracle_continuous_psnr": 32.895206414069015,
+      "oracle_alpha_mean": 0.27879491448402405,
+      "oracle_nonzero_fraction": 0.45434898138046265,
+      "BPP_mse": 0.0007702525472268462,
+      "Oracle_mse": 0.0005134277744218707
+    },
+    {
+      "frame": 41,
+      "BPP_psnr": 31.738447771868046,
+      "Oracle_continuous_psnr": 33.66795484243207,
+      "oracle_alpha_mean": 0.2765945792198181,
+      "oracle_nonzero_fraction": 0.457836389541626,
+      "BPP_mse": 0.0006701240781694651,
+      "Oracle_mse": 0.00042973874951712787
+    },
+    {
+      "frame": 42,
+      "BPP_psnr": 32.133819316088235,
+      "Oracle_continuous_psnr": 34.044682961638735,
+      "oracle_alpha_mean": 0.2639557719230652,
+      "oracle_nonzero_fraction": 0.4499468505382538,
+      "BPP_mse": 0.0006118121091276407,
+      "Oracle_mse": 0.0003940321912523359
+    },
+    {
+      "frame": 43,
+      "BPP_psnr": 31.81031152366055,
+      "Oracle_continuous_psnr": 33.69808147161356,
+      "oracle_alpha_mean": 0.2665949761867523,
+      "oracle_nonzero_fraction": 0.45483508706092834,
+      "BPP_mse": 0.0006591266137547791,
+      "Oracle_mse": 0.00042676800512708724
+    },
+    {
+      "frame": 44,
+      "BPP_psnr": 31.90604910987231,
+      "Oracle_continuous_psnr": 33.78647876595704,
+      "oracle_alpha_mean": 0.2711775004863739,
+      "oracle_nonzero_fraction": 0.4552702009677887,
+      "BPP_mse": 0.0006447555497288704,
+      "Oracle_mse": 0.00041816927841864526
+    },
+    {
+      "frame": 45,
+      "BPP_psnr": 31.90227310735721,
+      "Oracle_continuous_psnr": 33.775149392732374,
+      "oracle_alpha_mean": 0.273395836353302,
+      "oracle_nonzero_fraction": 0.4581684172153473,
+      "BPP_mse": 0.0006453163805417717,
+      "Oracle_mse": 0.00041926157427951694
+    },
+    {
+      "frame": 46,
+      "BPP_psnr": 31.842966251827953,
+      "Oracle_continuous_psnr": 33.72633161691423,
+      "oracle_alpha_mean": 0.27354732155799866,
+      "oracle_nonzero_fraction": 0.45739367604255676,
+      "BPP_mse": 0.0006541892071254551,
+      "Oracle_mse": 0.0004240009584464133
+    },
+    {
+      "frame": 47,
+      "BPP_psnr": 31.824815767624514,
+      "Oracle_continuous_psnr": 33.69647119199151,
+      "oracle_alpha_mean": 0.27329251170158386,
+      "oracle_nonzero_fraction": 0.4573546051979065,
+      "BPP_mse": 0.0006569289835169911,
+      "Oracle_mse": 0.00042692627175711095
+    },
+    {
+      "frame": 48,
+      "BPP_psnr": 31.821340018206822,
+      "Oracle_continuous_psnr": 33.729712237892066,
+      "oracle_alpha_mean": 0.2681165039539337,
+      "oracle_nonzero_fraction": 0.45391058921813965,
+      "BPP_mse": 0.0006574549479410052,
+      "Oracle_mse": 0.00042367103742435575
+    },
+    {
+      "frame": 49,
+      "BPP_psnr": 31.69611910447033,
+      "Oracle_continuous_psnr": 33.58005419906183,
+      "oracle_alpha_mean": 0.2703050971031189,
+      "oracle_nonzero_fraction": 0.4563324749469757,
+      "BPP_mse": 0.0006766873993910849,
+      "Oracle_mse": 0.00043852522503584623
+    },
+    {
+      "frame": 50,
+      "BPP_psnr": 31.56962783865652,
+      "Oracle_continuous_psnr": 33.39297934412967,
+      "oracle_alpha_mean": 0.2750236988067627,
+      "oracle_nonzero_fraction": 0.4553993046283722,
+      "BPP_mse": 0.0006966862129047513,
+      "Oracle_mse": 0.0004578277003020048
+    },
+    {
+      "frame": 51,
+      "BPP_psnr": 31.271328436834903,
+      "Oracle_continuous_psnr": 33.05111573952133,
+      "oracle_alpha_mean": 0.27767685055732727,
+      "oracle_nonzero_fraction": 0.45802736282348633,
+      "BPP_mse": 0.0007462204666808248,
+      "Oracle_mse": 0.0004953229217790067
+    },
+    {
+      "frame": 52,
+      "BPP_psnr": 31.478537306454673,
+      "Oracle_continuous_psnr": 33.280900031433426,
+      "oracle_alpha_mean": 0.2804030478000641,
+      "oracle_nonzero_fraction": 0.4578928053379059,
+      "BPP_mse": 0.0007114530890248716,
+      "Oracle_mse": 0.0004697967378888279
+    },
+    {
+      "frame": 53,
+      "BPP_psnr": 32.17565952434648,
+      "Oracle_continuous_psnr": 34.18746164042569,
+      "oracle_alpha_mean": 0.26914721727371216,
+      "oracle_nonzero_fraction": 0.4639844000339508,
+      "BPP_mse": 0.0006059461738914251,
+      "Oracle_mse": 0.00038128861342556775
+    },
+    {
+      "frame": 54,
+      "BPP_psnr": 32.574279727773046,
+      "Oracle_continuous_psnr": 34.58113298767437,
+      "oracle_alpha_mean": 0.2601071000099182,
+      "oracle_nonzero_fraction": 0.4584895968437195,
+      "BPP_mse": 0.0005528050824068487,
+      "Oracle_mse": 0.00034824645263142884
+    },
+    {
+      "frame": 55,
+      "BPP_psnr": 32.25723069419928,
+      "Oracle_continuous_psnr": 34.20940445298831,
+      "oracle_alpha_mean": 0.26741981506347656,
+      "oracle_nonzero_fraction": 0.46002063155174255,
+      "BPP_mse": 0.0005946712335571647,
+      "Oracle_mse": 0.00037936700391583145
+    },
+    {
+      "frame": 56,
+      "BPP_psnr": 32.041900114637826,
+      "Oracle_continuous_psnr": 33.88924515501423,
+      "oracle_alpha_mean": 0.27074921131134033,
+      "oracle_nonzero_fraction": 0.4573524296283722,
+      "BPP_mse": 0.0006248992285691202,
+      "Oracle_mse": 0.0004083903622813523
+    },
+    {
+      "frame": 57,
+      "BPP_psnr": 32.05436223653941,
+      "Oracle_continuous_psnr": 33.89698921593157,
+      "oracle_alpha_mean": 0.27412036061286926,
+      "oracle_nonzero_fraction": 0.4594607353210449,
+      "BPP_mse": 0.0006231086445041001,
+      "Oracle_mse": 0.0004076627956237644
+    },
+    {
+      "frame": 58,
+      "BPP_psnr": 32.034639956110226,
+      "Oracle_continuous_psnr": 33.901142786788895,
+      "oracle_alpha_mean": 0.2755308747291565,
+      "oracle_nonzero_fraction": 0.4604969620704651,
+      "BPP_mse": 0.0006259447545744479,
+      "Oracle_mse": 0.00040727309533394873
+    },
+    {
+      "frame": 59,
+      "BPP_psnr": 32.18787229758255,
+      "Oracle_continuous_psnr": 34.080853824089616,
+      "oracle_alpha_mean": 0.2757476568222046,
+      "oracle_nonzero_fraction": 0.46144533157348633,
+      "BPP_mse": 0.0006042445893399417,
+      "Oracle_mse": 0.00039076406392268836
+    },
+    {
+      "frame": 60,
+      "BPP_psnr": 32.1706549175325,
+      "Oracle_continuous_psnr": 34.0104868231765,
+      "oracle_alpha_mean": 0.27097830176353455,
+      "oracle_nonzero_fraction": 0.4548947513103485,
+      "BPP_mse": 0.0006066448404453695,
+      "Oracle_mse": 0.00039714702870696783
+    },
+    {
+      "frame": 61,
+      "BPP_psnr": 32.06757188698901,
+      "Oracle_continuous_psnr": 33.86847214446085,
+      "oracle_alpha_mean": 0.27485302090644836,
+      "oracle_nonzero_fraction": 0.45658639073371887,
+      "BPP_mse": 0.0006212162552401423,
+      "Oracle_mse": 0.00041034843889065087
+    },
+    {
+      "frame": 62,
+      "BPP_psnr": 32.09639098455263,
+      "Oracle_continuous_psnr": 33.847647197305704,
+      "oracle_alpha_mean": 0.2789462208747864,
+      "oracle_nonzero_fraction": 0.4587673842906952,
+      "BPP_mse": 0.0006171076092869043,
+      "Oracle_mse": 0.00041232083458453417
+    },
+    {
+      "frame": 63,
+      "BPP_psnr": 32.298347482470845,
+      "Oracle_continuous_psnr": 34.14201030129198,
+      "oracle_alpha_mean": 0.26670002937316895,
+      "oracle_nonzero_fraction": 0.45292535424232483,
+      "BPP_mse": 0.0005890677566640079,
+      "Oracle_mse": 0.0003852999652735889
+    },
+    {
+      "frame": 64,
+      "BPP_psnr": 32.49496470226401,
+      "Oracle_continuous_psnr": 34.35443779474597,
+      "oracle_alpha_mean": 0.2688845694065094,
+      "oracle_nonzero_fraction": 0.45277780294418335,
+      "BPP_mse": 0.0005629936931654811,
+      "Oracle_mse": 0.00036690718843601644
+    },
+    {
+      "frame": 65,
+      "BPP_psnr": 32.510903416644965,
+      "Oracle_continuous_psnr": 34.31785233262898,
+      "oracle_alpha_mean": 0.26569634675979614,
+      "oracle_nonzero_fraction": 0.4549804925918579,
+      "BPP_mse": 0.0005609312793239951,
+      "Oracle_mse": 0.0003700111119542271
+    },
+    {
+      "frame": 66,
+      "BPP_psnr": 32.7105154728971,
+      "Oracle_continuous_psnr": 34.54229863307556,
+      "oracle_alpha_mean": 0.26304471492767334,
+      "oracle_nonzero_fraction": 0.4497569501399994,
+      "BPP_mse": 0.0005357330664992332,
+      "Oracle_mse": 0.00035137441591359675
+    },
+    {
+      "frame": 67,
+      "BPP_psnr": 33.64345943390029,
+      "Oracle_continuous_psnr": 35.52978576860313,
+      "oracle_alpha_mean": 0.26090458035469055,
+      "oracle_nonzero_fraction": 0.45387154817581177,
+      "BPP_mse": 0.00043216944322921336,
+      "Oracle_mse": 0.0002799119392875582
+    },
+    {
+      "frame": 68,
+      "BPP_psnr": 33.38438084217694,
+      "Oracle_continuous_psnr": 35.28164849743441,
+      "oracle_alpha_mean": 0.2691826820373535,
+      "oracle_nonzero_fraction": 0.4561838209629059,
+      "BPP_mse": 0.00045873504132032394,
+      "Oracle_mse": 0.0002963706210721284
+    },
+    {
+      "frame": 69,
+      "BPP_psnr": 33.21802213617613,
+      "Oracle_continuous_psnr": 35.03107098889066,
+      "oracle_alpha_mean": 0.27208006381988525,
+      "oracle_nonzero_fraction": 0.45233073830604553,
+      "BPP_mse": 0.0004766480124089867,
+      "Oracle_mse": 0.00031397343263961375
+    },
+    {
+      "frame": 70,
+      "BPP_psnr": 33.399616920839705,
+      "Oracle_continuous_psnr": 35.20111558766006,
+      "oracle_alpha_mean": 0.271601140499115,
+      "oracle_nonzero_fraction": 0.45247071981430054,
+      "BPP_mse": 0.00045712850987911224,
+      "Oracle_mse": 0.00030191760743036866
+    },
+    {
+      "frame": 71,
+      "BPP_psnr": 33.49653232170782,
+      "Oracle_continuous_psnr": 35.38903790420988,
+      "oracle_alpha_mean": 0.2705238163471222,
+      "oracle_nonzero_fraction": 0.4533962905406952,
+      "BPP_mse": 0.0004470403946470469,
+      "Oracle_mse": 0.00028913203277625144
+    },
+    {
+      "frame": 72,
+      "BPP_psnr": 33.40793704803244,
+      "Oracle_continuous_psnr": 35.339842692177704,
+      "oracle_alpha_mean": 0.2600250840187073,
+      "oracle_nonzero_fraction": 0.4482313394546509,
+      "BPP_mse": 0.0004562535905279219,
+      "Oracle_mse": 0.0002924258296843618
+    },
+    {
+      "frame": 73,
+      "BPP_psnr": 32.93405473542989,
+      "Oracle_continuous_psnr": 34.83705598342364,
+      "oracle_alpha_mean": 0.2670494616031647,
+      "oracle_nonzero_fraction": 0.45338109135627747,
+      "BPP_mse": 0.0005088555626571178,
+      "Oracle_mse": 0.0003283177793491632
+    },
+    {
+      "frame": 74,
+      "BPP_psnr": 32.97971613528299,
+      "Oracle_continuous_psnr": 34.831223579279715,
+      "oracle_alpha_mean": 0.2739798128604889,
+      "oracle_nonzero_fraction": 0.45540690422058105,
+      "BPP_mse": 0.0005035335198044777,
+      "Oracle_mse": 0.00032875899341888726
+    },
+    {
+      "frame": 75,
+      "BPP_psnr": 33.125091302678754,
+      "Oracle_continuous_psnr": 34.98462651231748,
+      "oracle_alpha_mean": 0.2696792185306549,
+      "oracle_nonzero_fraction": 0.4530251920223236,
+      "BPP_mse": 0.0004869572876486927,
+      "Oracle_mse": 0.00031734915683045983
+    },
+    {
+      "frame": 76,
+      "BPP_psnr": 33.36336347708551,
+      "Oracle_continuous_psnr": 35.27382493763047,
+      "oracle_alpha_mean": 0.26874876022338867,
+      "oracle_nonzero_fraction": 0.4533528685569763,
+      "BPP_mse": 0.00046096043661236763,
+      "Oracle_mse": 0.0002969049965031445
+    },
+    {
+      "frame": 77,
+      "BPP_psnr": 33.21917050657757,
+      "Oracle_continuous_psnr": 35.05456157058768,
+      "oracle_alpha_mean": 0.2753114700317383,
+      "oracle_nonzero_fraction": 0.4534461796283722,
+      "BPP_mse": 0.00047652199282310903,
+      "Oracle_mse": 0.0003122797643300146
+    },
+    {
+      "frame": 78,
+      "BPP_psnr": 33.349248304497856,
+      "Oracle_continuous_psnr": 35.282820197774356,
+      "oracle_alpha_mean": 0.2638086676597595,
+      "oracle_nonzero_fraction": 0.45231229066848755,
+      "BPP_mse": 0.0004624610592145473,
+      "Oracle_mse": 0.00029629067284986377
+    },
+    {
+      "frame": 79,
+      "BPP_psnr": 32.61592993155974,
+      "Oracle_continuous_psnr": 34.43107482318296,
+      "oracle_alpha_mean": 0.2732875943183899,
+      "oracle_nonzero_fraction": 0.4520041346549988,
+      "BPP_mse": 0.0005475288489833474,
+      "Oracle_mse": 0.0003604894154705107
+    },
+    {
+      "frame": 80,
+      "BPP_psnr": 33.19405350589908,
+      "Oracle_continuous_psnr": 35.23138926219146,
+      "oracle_alpha_mean": 0.27043479681015015,
+      "oracle_nonzero_fraction": 0.4585655629634857,
+      "BPP_mse": 0.00047928589629009366,
+      "Oracle_mse": 0.0002998203271999955
+    },
+    {
+      "frame": 81,
+      "BPP_psnr": 32.75880874272117,
+      "Oracle_continuous_psnr": 34.67552334294324,
+      "oracle_alpha_mean": 0.26636946201324463,
+      "oracle_nonzero_fraction": 0.45370662212371826,
+      "BPP_mse": 0.0005298087489791214,
+      "Oracle_mse": 0.00034075925941579044
+    },
+    {
+      "frame": 82,
+      "BPP_psnr": 32.58402546031381,
+      "Oracle_continuous_psnr": 34.492774202734594,
+      "oracle_alpha_mean": 0.26912549138069153,
+      "oracle_nonzero_fraction": 0.4546169936656952,
+      "BPP_mse": 0.0005515659577213228,
+      "Oracle_mse": 0.00035540421959012747
+    },
+    {
+      "frame": 83,
+      "BPP_psnr": 32.628234962518626,
+      "Oracle_continuous_psnr": 34.534892565577195,
+      "oracle_alpha_mean": 0.2714134752750397,
+      "oracle_nonzero_fraction": 0.45659181475639343,
+      "BPP_mse": 0.0005459797102957964,
+      "Oracle_mse": 0.0003519741294439882
+    },
+    {
+      "frame": 84,
+      "BPP_psnr": 32.374089514095765,
+      "Oracle_continuous_psnr": 34.199466170576386,
+      "oracle_alpha_mean": 0.26766303181648254,
+      "oracle_nonzero_fraction": 0.4489626884460449,
+      "BPP_mse": 0.0005788833368569613,
+      "Oracle_mse": 0.0003802361316047609
+    },
+    {
+      "frame": 85,
+      "BPP_psnr": 32.261815653836614,
+      "Oracle_continuous_psnr": 34.10482415350891,
+      "oracle_alpha_mean": 0.268368661403656,
+      "oracle_nonzero_fraction": 0.45036351680755615,
+      "BPP_mse": 0.0005940437549725175,
+      "Oracle_mse": 0.00038861323264427483
+    },
+    {
+      "frame": 86,
+      "BPP_psnr": 32.05936531991603,
+      "Oracle_continuous_psnr": 33.8964497603886,
+      "oracle_alpha_mean": 0.26857057213783264,
+      "oracle_nonzero_fraction": 0.4507128894329071,
+      "BPP_mse": 0.0006223912350833416,
+      "Oracle_mse": 0.0004077134362887591
+    },
+    {
+      "frame": 87,
+      "BPP_psnr": 31.819598573909616,
+      "Oracle_continuous_psnr": 33.49853769601036,
+      "oracle_alpha_mean": 0.27616068720817566,
+      "oracle_nonzero_fraction": 0.44713759422302246,
+      "BPP_mse": 0.0006577186286449432,
+      "Oracle_mse": 0.0004468340193852782
+    },
+    {
+      "frame": 88,
+      "BPP_psnr": 31.95731121804996,
+      "Oracle_continuous_psnr": 33.783381391623394,
+      "oracle_alpha_mean": 0.2659902572631836,
+      "oracle_nonzero_fraction": 0.4434613883495331,
+      "BPP_mse": 0.0006371898925863206,
+      "Oracle_mse": 0.00041846762178465724
+    },
+    {
+      "frame": 89,
+      "BPP_psnr": 32.30655825429319,
+      "Oracle_continuous_psnr": 34.114259480755486,
+      "oracle_alpha_mean": 0.2596950829029083,
+      "oracle_nonzero_fraction": 0.44162437319755554,
+      "BPP_mse": 0.000587955117225647,
+      "Oracle_mse": 0.0003877698618452996
+    },
+    {
+      "frame": 90,
+      "BPP_psnr": 32.82500660410696,
+      "Oracle_continuous_psnr": 34.69206581933899,
+      "oracle_alpha_mean": 0.2590010166168213,
+      "oracle_nonzero_fraction": 0.4442524015903473,
+      "BPP_mse": 0.0005217943107709289,
+      "Oracle_mse": 0.00033946376061066985
+    },
+    {
+      "frame": 91,
+      "BPP_psnr": 32.422797121619354,
+      "Oracle_continuous_psnr": 34.244721820867085,
+      "oracle_alpha_mean": 0.26656627655029297,
+      "oracle_nonzero_fraction": 0.4477701783180237,
+      "BPP_mse": 0.000572427234146744,
+      "Oracle_mse": 0.00037629445432685316
+    },
+    {
+      "frame": 92,
+      "BPP_psnr": 33.079548350313644,
+      "Oracle_continuous_psnr": 35.05954086830877,
+      "oracle_alpha_mean": 0.2740021049976349,
+      "oracle_nonzero_fraction": 0.4588509202003479,
+      "BPP_mse": 0.0004920907085761428,
+      "Oracle_mse": 0.00031192193273454905
+    },
+    {
+      "frame": 93,
+      "BPP_psnr": 32.656279855171306,
+      "Oracle_continuous_psnr": 34.54360353275758,
+      "oracle_alpha_mean": 0.2630213499069214,
+      "oracle_nonzero_fraction": 0.4478417932987213,
+      "BPP_mse": 0.0005424653645604849,
+      "Oracle_mse": 0.0003512688563205302
+    },
+    {
+      "frame": 94,
+      "BPP_psnr": 31.917579258588166,
+      "Oracle_continuous_psnr": 33.73294889778391,
+      "oracle_alpha_mean": 0.2689136266708374,
+      "oracle_nonzero_fraction": 0.4496929347515106,
+      "BPP_mse": 0.0006430460489355028,
+      "Oracle_mse": 0.00042335540638305247
+    },
+    {
+      "frame": 95,
+      "BPP_psnr": 32.06460555344915,
+      "Oracle_continuous_psnr": 33.913647306898426,
+      "oracle_alpha_mean": 0.2741330564022064,
+      "oracle_nonzero_fraction": 0.45316949486732483,
+      "BPP_mse": 0.0006216407055035233,
+      "Oracle_mse": 0.0004061021318193525
+    },
+    {
+      "frame": 96,
+      "BPP_psnr": 32.37278793577711,
+      "Oracle_continuous_psnr": 34.192799049689526,
+      "oracle_alpha_mean": 0.26459816098213196,
+      "oracle_nonzero_fraction": 0.4437001049518585,
+      "BPP_mse": 0.0005790568538941443,
+      "Oracle_mse": 0.00038082030368968844
+    },
+    {
+      "frame": 97,
+      "BPP_psnr": 31.972886187218805,
+      "Oracle_continuous_psnr": 33.74657376446022,
+      "oracle_alpha_mean": 0.2770783305168152,
+      "oracle_nonzero_fraction": 0.4484505355358124,
+      "BPP_mse": 0.0006349088507704437,
+      "Oracle_mse": 0.00042202931945212185
+    },
+    {
+      "frame": 98,
+      "BPP_psnr": 31.681392420574067,
+      "Oracle_continuous_psnr": 33.42084451711902,
+      "oracle_alpha_mean": 0.2764389216899872,
+      "oracle_nonzero_fraction": 0.4472949206829071,
+      "BPP_mse": 0.0006789859035052359,
+      "Oracle_mse": 0.0004548995930235833
+    },
+    {
+      "frame": 99,
+      "BPP_psnr": 31.303242821496006,
+      "Oracle_continuous_psnr": 33.020961970953564,
+      "oracle_alpha_mean": 0.2826710343360901,
+      "oracle_nonzero_fraction": 0.4481673240661621,
+      "BPP_mse": 0.000740756921004504,
+      "Oracle_mse": 0.0004987739957869053
+    }
+  ],
+  "PSNR_headroom": 1.8576870905528722
+}

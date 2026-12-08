@@ -1,0 +1,43 @@
+name: course_EDSR_Mx4_FT10k_REDS000
+model_type: SRModel
+scale: 4
+num_gpu: 1
+manual_seed: 0
+
+datasets:
+  test:
+    name: REDS000
+    type: PairedImageDataset
+    dataroot_gt: ${VSR_DATA_ROOT}/val_sharp/000
+    dataroot_lq: ${VSR_DATA_ROOT}/val_sharp_bicubic/000
+    io_backend:
+      type: disk
+
+network_g:
+  type: EDSR
+  num_in_ch: 3
+  num_out_ch: 3
+  num_feat: 64
+  num_block: 16
+  upscale: 4
+  res_scale: 1
+  img_range: 255.
+  rgb_mean: [0.4488, 0.4371, 0.4040]
+
+path:
+  pretrain_network_g: experiments/course_EDSR_Mx4_REDS_finetune_30k/models/net_g_10000.pth
+  strict_load_g: true
+  param_key_g: params_ema
+
+val:
+  save_img: true
+  suffix: ~
+  metrics:
+    psnr:
+      type: calculate_psnr
+      crop_border: 0
+      test_y_channel: false
+    ssim:
+      type: calculate_ssim
+      crop_border: 0
+      test_y_channel: false
