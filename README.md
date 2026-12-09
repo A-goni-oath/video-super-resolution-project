@@ -21,6 +21,30 @@ Perceptual fusion reduces LPIPS by **13.26% on REDS** and **10.06% on Vimeo**, w
 
 ![Architecture](assets/figures/architecture.png)
 
+## Temporal results on REDS
+
+All rows cover the complete supplied REDS sample: 3,000 frames and 2,970 within-clip adjacent pairs. Lower is better. tLPIPS uses its raw scale; motion residuals use the same LR-derived SPyNet flow, validity masks and RGB normalization to `[0,1]`.
+
+| Method | tLPIPS ↓ | GT-reference residual ↓ | Warp MAE ↓ |
+|---|---:|---:|---:|
+| BasicVSR++ | 0.012002 | 0.012506 | 0.012376 |
+| Perceptual fusion | 0.009498 | 0.013298 | 0.013176 |
+| Temporal fusion | 0.010356 | 0.012853 | 0.012729 |
+
+Temporal fusion reduces both motion residuals relative to perceptual fusion, but worsens tLPIPS. Both fusion variants retain higher motion residuals than BasicVSR++. The temporal model continues training from the perceptual checkpoint and also supervises the previous output: this comparison does not isolate the causal effect of the temporal loss alone. Historical DIS-based scores are a separate protocol.
+
+## Final model selection
+
+R → P → T are successive training stages with both SR experts and optical flow frozen. Update counts are local to each stage.
+
+| Report variant | Registry name | Initialization | Training updates | Selected update |
+|---|---|---|---:|---:|
+| Reconstruction (R) | `Rec_Best` (alias of `Rec_OracleWarm32`) | Random initialization | 8,000 | 6,500 |
+| Perceptual (P) | `Per_Best` | Selected R checkpoint | 3,000 | 3,000 |
+| Temporal (T) | `Temporal_Best` | Selected P checkpoint | 3,000 | 1,000 |
+
+See [frozen model registry](learned_fusion_20261204/calibrated_v1/models_frozen.json) and [training settings](published_results/learned_fusion/training_settings.csv). `Rec_Single`, `Rec_Aligned` and `Rec_DoG` are input ablations, not the final selected R variant.
+
 ## Contents
 
 | Location | Contents |
@@ -163,7 +187,9 @@ python scripts/run.py -- native_wild_manual/run_native.py bpp
 
 Activate TecoGAN for `... run_native.py teco`; return to PyTorch for `... run_native.py fusion` and `... run_native.py videos`. Execute stages sequentially. The6-frame smoke test compares CPU and disk-backed FP32 propagation, requiring maximum difference≤1e-6; the recorded run achieved0.0. Full60-frame inference retains temporal context and uses approximately9GB disk cache to reduce host-memory pressure.
 
-![Native nighttime comparison](assets/figures/native_wild/native_comparison_frame30.png)
+![Native nighttime detail comparison](assets/figures/native_wild/native_wild_report_comparison.png)
+
+Matched storefront and pedestrian regions use identical crop coordinates and display settings. This native-pixel experiment has no paired HR ground truth; apparent sharpness does not establish reconstruction accuracy. [Six-method overview](assets/figures/native_wild/native_comparison_frame30.png).
 
 Watch [synchronized comparison](assets/videos/native_wild/comparison_native.mp4) and [native input](assets/videos/native_wild/native_input.mp4). Frame plots cannot by themselves establish reduced flicker. Native-input GT quality/tLPIPS and new Warp MAE were not computed; earlier synthetic-downsampling Wild scores must not be assigned to this new experiment. Self-recorded and online footage remain separate; stock footage does not satisfy self-filming by itself.
 
@@ -177,8 +203,53 @@ Watch [synchronized comparison](assets/videos/native_wild/comparison_native.mp4)
 - Only one training seed is available. Bootstrap intervals describe sampling variability, not independent-training variability.
 - Gate-only latency excludes the two experts, flow, features and I/O. It is not end-to-end pipeline FPS. The native-input demonstration uses a different resolution.
 
+## Supplementary report material
+
+The following implementation table and two localized REDS comparisons are retained here so the main report can stay within its page limit. The images are extracted at their original embedded resolution from the team's report, without rescaling, sharpening or contrast adjustment. Figure numbers may change in the final PDF; refer to the scene and frame identifiers below.
+
+### Implementation settings
+
+| Component | Setting |
+|---|---|
+| EDSR-M | 64 feature channels; 16 residual blocks. |
+| EDSR-L | 256 feature channels; 32 residual blocks. |
+| EDVR-L | Five-frame input window; `reflection_circle` boundary padding. |
+| TecoGAN | 16 residual blocks; warm-up indices `(5,4,3,2,1)` (zero-based); recurrent state reset between clips. |
+| Fusion inputs | 9 channels for single-frame input; 23 for aligned three-frame input; 29 with RGB DoG features. |
+| DoG | Gaussian scales σ₁ = 1 and σ₂ = 2, measured in HR pixels. |
+| Fusion optimization | Batch size 8; initial learning rate 3 × 10⁻⁴; cosine annealing to 3 × 10⁻⁵; gradient-norm clipping at 1.0. |
+| Training loss region | Reconstruction loss excludes a 16-pixel border on each side of the 128 × 128 patch. |
+| Test evaluation | Full-image RGB evaluation with `crop_border=0`. |
+
+The training loss border and test evaluation border are different settings. Full optimization and selection details are in [reproduction notes](docs/REPRODUCIBILITY.md).
+
+### Localized REDS 000 comparison — frame 89
+
+![Localized REDS 000 comparison, frame 89](assets/figures/supplementary/zoom_brick_road.png)
+
+Red box A locates brick-joint boundaries; blue box B locates the tiled roof edge and high-contrast eave contour. Each enlarged panel contains the same 96 × 96 HR pixels. Panels compare BasicVSR++, registered TecoGAN, perceptual fusion and GT. Fusion moderates some generator edge distortions while remaining close to BasicVSR++; the change is modest. GT is shown to distinguish visible detail from reference accuracy.
+
+### Localized REDS 015 comparison — frame 79
+
+![Localized REDS 015 comparison, frame 79](assets/figures/supplementary/zoom_structure_road.png)
+
+Box A highlights diagonal blue supports and their intersections; box B highlights the yellow diamond sign and its black arrow. Identical regions expose boundary continuity and blur. Fusion retains structural outlines close to BasicVSR++ compared with the more distorted registered-generator edges. These selected examples do not establish uniformly sharper or more accurate reconstruction.
+
+### Report-to-artifact index
+
+| Report content | Repository evidence |
+|---|---|
+| Complete baseline results, separated by dataset | [HPC baseline tables](published_results/hpc_baselines/) |
+| Final REDS image and temporal metrics | [REDS complete results](published_results/learned_fusion/REDS_complete_results.csv) |
+| Final Vimeo image metrics | [Vimeo complete results](published_results/learned_fusion/Vimeo_complete_results.csv) |
+| Selected model training and checkpoints | [Training settings](published_results/learned_fusion/training_settings.csv), [model registry](learned_fusion_20261204/calibrated_v1/models_frozen.json) |
+| Full implementation settings | [Table above](#implementation-settings), [reproduction notes](docs/REPRODUCIBILITY.md) |
+| Additional REDS qualitative figures | [REDS 000](#localized-reds-000-comparison--frame-89), [REDS 015](#localized-reds-015-comparison--frame-79) |
+| Native-pixel nighttime protocol and verification | [Native Wild records](published_results/native_wild/) |
+| Native-pixel nighttime comparison video | [Synchronized video](assets/videos/native_wild/comparison_native.mp4) |
+
 ## Credits and licensing
 
 BasicSR and TecoGAN licenses are retained under `third_party/`. Source snapshots include project compatibility changes, including torchvision deformable convolution and image metric imports. Read [third-party notices](THIRD_PARTY_NOTICES.md) and [asset provenance](docs/ASSETS.md). Original project contributions are provided for course review without an additional blanket license grant. Dataset/example imagery and pretrained weights retain their respective owners' rights.
 
-The PDF report is maintained separately by the team; a draft with unfinished author details is intentionally not published here. This public repository can be linked from the report abstract.
+The report is being finalized by the team. The final PDF and LaTeX source will be linked here after the submission version is frozen. Supplementary figures and implementation settings are available above. This public repository can be linked from the report abstract.
